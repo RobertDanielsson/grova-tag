@@ -53,6 +53,7 @@
     <a class="logo" href="./"><picture><source srcset="bilder/mark-dark.png" media="(prefers-color-scheme: dark)"><img src="bilder/mark.png" alt="Grova Tag" width="341" height="90"></picture></a>
     <ul>
       <li class="wide"><a href="./#tjanster">Tjänster</a></li>
+      <li><a href="./#galleri">Galleri</a></li>
       <li><a href="nyheter.html">Nyheter</a></li>
       <li><a class="btn" href="kontakt.html">Kontakt</a></li>
     </ul>
@@ -122,7 +123,7 @@
     </div>
   </section>
 
-  <section id="galleri" hidden>
+  <section id="galleri">
     <div class="wrap">
       <div class="head reveal">
         <p class="eyebrow">Galleri</p>
@@ -134,10 +135,6 @@
         <button type="button" data-cat="alla" aria-pressed="true">Alla</button>
         <button type="button" data-cat="rivning" aria-pressed="false">Rivning</button>
         <button type="button" data-cat="haltagning" aria-pressed="false">Håltagning</button>
-        <button type="button" data-cat="bygg" aria-pressed="false">Bygg</button>
-        <button type="button" data-cat="renovering" aria-pressed="false">Renovering</button>
-        <button type="button" data-cat="betong" aria-pressed="false">Betong</button>
-        <button type="button" data-cat="ovrigt" aria-pressed="false">Övrigt</button>
       </div>
 
       <!--
@@ -146,18 +143,16 @@
         Saknas bilden visas en randig platshållare.
       -->
       <div class="gallery reveal">
-        <figure data-cat="rivning"><img src="bilder/rivning-1.jpg" alt="Köksrivning" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Köksrivning</figcaption></figure>
-        <figure data-cat="rivning"><img src="bilder/rivning-2.jpg" alt="Rivning av innervägg" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Rivning av innervägg</figcaption></figure>
-        <figure data-cat="haltagning"><img src="bilder/haltagning-1.jpg" alt="Dörröppning i betongvägg" loading="lazy" onerror="this.remove()"><figcaption><small>Håltagning</small>Dörröppning i betongvägg</figcaption></figure>
-        <figure data-cat="haltagning"><img src="bilder/haltagning-2.jpg" alt="Kärnborrning för ventilation" loading="lazy" onerror="this.remove()"><figcaption><small>Håltagning</small>Kärnborrning för ventilation</figcaption></figure>
-        <figure data-cat="bygg"><img src="bilder/bygg-1.jpg" alt="Altanbygge" loading="lazy" onerror="this.remove()"><figcaption><small>Bygg</small>Altanbygge</figcaption></figure>
-        <figure data-cat="bygg"><img src="bilder/bygg-2.jpg" alt="Förråd" loading="lazy" onerror="this.remove()"><figcaption><small>Bygg</small>Förråd</figcaption></figure>
-        <figure data-cat="renovering"><img src="bilder/renovering-1.jpg" alt="Badrumsrenovering" loading="lazy" onerror="this.remove()"><figcaption><small>Renovering</small>Badrumsrenovering</figcaption></figure>
-        <figure data-cat="renovering"><img src="bilder/renovering-2.jpg" alt="Nytt kök" loading="lazy" onerror="this.remove()"><figcaption><small>Renovering</small>Nytt kök</figcaption></figure>
-        <figure data-cat="betong"><img src="bilder/betong-1.jpg" alt="Gjuten platta" loading="lazy" onerror="this.remove()"><figcaption><small>Betong</small>Gjuten platta</figcaption></figure>
-        <figure data-cat="betong"><img src="bilder/betong-2.jpg" alt="Betongtrappa" loading="lazy" onerror="this.remove()"><figcaption><small>Betong</small>Betongtrappa</figcaption></figure>
-        <figure data-cat="ovrigt"><img src="bilder/ovrigt-1.jpg" alt="Markarbete" loading="lazy" onerror="this.remove()"><figcaption><small>Övrigt</small>Markarbete</figcaption></figure>
-        <figure data-cat="ovrigt"><img src="bilder/ovrigt-2.jpg" alt="Bortforsling" loading="lazy" onerror="this.remove()"><figcaption><small>Övrigt</small>Bortforsling</figcaption></figure>
+        <figure data-cat="rivning"><img src="bilder/rivning-1.jpg" width="900" height="1200" alt="Badrum rivet ner till väggen" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Badrum rivet ner till väggen</figcaption></figure>
+        <figure data-cat="haltagning"><img src="bilder/haltagning-2.jpg" width="900" height="1200" alt="Kärnborrade hål i betonggolv" loading="lazy" onerror="this.remove()"><figcaption><small>Håltagning</small>Kärnborrade hål i betonggolv</figcaption></figure>
+        <figure data-cat="rivning"><img src="bilder/rivning-3.jpg" width="900" height="1200" alt="Golvet uppbilat runt brunnen" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Golvet uppbilat runt brunnen</figcaption></figure>
+        <figure data-cat="haltagning"><img src="bilder/haltagning-1.jpg" width="900" height="1200" alt="Håltagning i vägg med borrstativ" loading="lazy" onerror="this.remove()"><figcaption><small>Håltagning</small>Håltagning i vägg med borrstativ</figcaption></figure>
+        <figure data-cat="rivning"><img src="bilder/rivning-2.jpg" width="900" height="1200" alt="Kakel och tätskikt bortrivet" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Kakel och tätskikt bortrivet</figcaption></figure>
+        <figure data-cat="haltagning"><img src="bilder/haltagning-4.jpg" width="1200" height="900" alt="Spår sågat i betonggolv för rör" loading="lazy" onerror="this.remove()"><figcaption><small>Håltagning</small>Spår sågat i betonggolv för rör</figcaption></figure>
+        <figure data-cat="rivning"><img src="bilder/rivning-5.jpg" width="900" height="1200" alt="Uppbilat golv inför ny brunn" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Uppbilat golv inför ny brunn</figcaption></figure>
+        <figure data-cat="haltagning"><img src="bilder/haltagning-3.jpg" width="900" height="1200" alt="Kärnborrning i golv" loading="lazy" onerror="this.remove()"><figcaption><small>Håltagning</small>Kärnborrning i golv</figcaption></figure>
+        <figure data-cat="rivning"><img src="bilder/rivning-4.jpg" width="900" height="1200" alt="Badrum rivet till betong" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Badrum rivet till betong</figcaption></figure>
+        <figure data-cat="rivning"><img src="bilder/rivning-6.jpg" width="900" height="1200" alt="Golvet skyddat innan jobbet" loading="lazy" onerror="this.remove()"><figcaption><small>Rivning</small>Golvet skyddat innan jobbet</figcaption></figure>
       </div>
     </div>
   </section>
