@@ -34,6 +34,9 @@ box?.addEventListener('click', () => box.close());
 
 // Contact form → Web3Forms emails it to us. If that fails, open the visitor's mail app with the message filled in.
 const form = document.querySelector('#offert');
+// Service pages link here with ?jobb=Rivning; ignore values that aren't an option so the select never goes blank
+const jobb = new URLSearchParams(location.search).get('jobb');
+if (form && [...form.jobb.options].some((o) => o.value === jobb)) form.jobb.value = jobb;
 form?.addEventListener('submit', async (e) => {
   e.preventDefault();
   const d = new FormData(form);
